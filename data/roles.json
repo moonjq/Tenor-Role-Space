@@ -1,0 +1,275 @@
+[
+  {
+    "name": "Almaviva",
+    "endurance": 35,
+    "projection": 12,
+    "fach": 0,
+    "pitch": 4
+  },
+  {
+    "name": "Tonio",
+    "endurance": 19,
+    "projection": 23,
+    "fach": 0,
+    "pitch": 4
+  },
+  {
+    "name": "Arturo",
+    "endurance": 72,
+    "projection": 25,
+    "fach": 0,
+    "pitch": 5
+  },
+  {
+    "name": "Don Ottavio",
+    "endurance": 19,
+    "projection": 8,
+    "fach": 1,
+    "pitch": 3
+  },
+  {
+    "name": "Nemorino",
+    "endurance": 28,
+    "projection": 29,
+    "fach": 1,
+    "pitch": 3
+  },
+  {
+    "name": "Tamino",
+    "endurance": 35,
+    "projection": 20,
+    "fach": 1,
+    "pitch": 2
+  },
+  {
+    "name": "Alfredo",
+    "endurance": 41,
+    "projection": 37,
+    "fach": 1,
+    "pitch": 3
+  },
+  {
+    "name": "Duca",
+    "endurance": 51,
+    "projection": 30,
+    "fach": 1,
+    "pitch": 4
+  },
+  {
+    "name": "Edgardo",
+    "endurance": 58,
+    "projection": 43,
+    "fach": 1,
+    "pitch": 3
+  },
+  {
+    "name": "Faust",
+    "endurance": 62,
+    "projection": 35,
+    "fach": 1,
+    "pitch": 3
+  },
+  {
+    "name": "Rodolfo",
+    "endurance": 46,
+    "projection": 48,
+    "fach": 1,
+    "pitch": 4
+  },
+  {
+    "name": "Pinkerton",
+    "endurance": 39,
+    "projection": 57,
+    "fach": 2,
+    "pitch": 3
+  },
+  {
+    "name": "Cavaradossi",
+    "endurance": 48,
+    "projection": 65,
+    "fach": 2,
+    "pitch": 3
+  },
+  {
+    "name": "Riccardo",
+    "endurance": 65,
+    "projection": 59,
+    "fach": 2,
+    "pitch": 3
+  },
+  {
+    "name": "Don Carlo",
+    "endurance": 72,
+    "projection": 67,
+    "fach": 2,
+    "pitch": 3
+  },
+  {
+    "name": "Des Grieux",
+    "endurance": 60,
+    "projection": 72,
+    "fach": 2,
+    "pitch": 3
+  },
+  {
+    "name": "Turiddu",
+    "endurance": 25,
+    "projection": 66,
+    "fach": 2,
+    "pitch": 3
+  },
+  {
+    "name": "Canio",
+    "endurance": 32,
+    "projection": 81,
+    "fach": 3,
+    "pitch": 2
+  },
+  {
+    "name": "Calaf",
+    "endurance": 55,
+    "projection": 94,
+    "fach": 3,
+    "pitch": 4
+  },
+  {
+    "name": "Radamès",
+    "endurance": 64,
+    "projection": 83,
+    "fach": 3,
+    "pitch": 3
+  },
+  {
+    "name": "Manrico",
+    "endurance": 57,
+    "projection": 77,
+    "fach": 3,
+    "pitch": 4
+  },
+  {
+    "name": "Don Alvaro",
+    "endurance": 78,
+    "projection": 81,
+    "fach": 3,
+    "pitch": 3
+  },
+  {
+    "name": "Chénier",
+    "endurance": 74,
+    "projection": 91,
+    "fach": 3,
+    "pitch": 3
+  },
+  {
+    "name": "Otello",
+    "endurance": 88,
+    "projection": 96,
+    "fach": 3,
+    "pitch": 4
+  },
+  {
+    "name": "Steuermann",
+    "endurance": 8,
+    "projection": 17,
+    "fach": 1,
+    "pitch": 2
+  },
+  {
+    "name": "David",
+    "endurance": 42,
+    "projection": 9,
+    "fach": 5,
+    "pitch": 2
+  },
+  {
+    "name": "Erik",
+    "endurance": 22,
+    "projection": 49,
+    "fach": 4,
+    "pitch": 2
+  },
+  {
+    "name": "Loge",
+    "endurance": 49,
+    "projection": 51,
+    "fach": 5,
+    "pitch": 2
+  },
+  {
+    "name": "Mime (Rh.)",
+    "endurance": 8,
+    "projection": 34,
+    "fach": 5,
+    "pitch": 1
+  },
+  {
+    "name": "Mime (S.)",
+    "endurance": 70,
+    "projection": 12,
+    "fach": 5,
+    "pitch": 2
+  },
+  {
+    "name": "Rienzi",
+    "endurance": 80,
+    "projection": 71,
+    "fach": 4,
+    "pitch": 3
+  },
+  {
+    "name": "Walther",
+    "endurance": 76,
+    "projection": 48,
+    "fach": 4,
+    "pitch": 2
+  },
+  {
+    "name": "Lohengrin",
+    "endurance": 84,
+    "projection": 58,
+    "fach": 4,
+    "pitch": 2
+  },
+  {
+    "name": "Parsifal",
+    "endurance": 91,
+    "projection": 49,
+    "fach": 4,
+    "pitch": 2
+  },
+  {
+    "name": "Siegmund",
+    "endurance": 45,
+    "projection": 85,
+    "fach": 4,
+    "pitch": 1
+  },
+  {
+    "name": "Tannhäuser",
+    "endurance": 90,
+    "projection": 78,
+    "fach": 4,
+    "pitch": 2
+  },
+  {
+    "name": "Siegfried (G.)",
+    "endurance": 94,
+    "projection": 88,
+    "fach": 4,
+    "pitch": 2
+  },
+  {
+    "name": "Tristan",
+    "endurance": 98,
+    "projection": 96,
+    "fach": 4,
+    "pitch": 3
+  },
+  {
+    "name": "Siegfried (S.)",
+    "endurance": 96,
+    "projection": 100,
+    "fach": 4,
+    "pitch": 4
+  }
+]
