@@ -1,5 +1,10 @@
 # Tenor Role Space
 
+[Open interactive visualization](https://moonjq.github.io/Tenor-Role-Space/)
+
+![Tenor role requirement space](assets/role-space.svg)
+
+
 Exploratory multidimensional visualization of operatic tenor role requirements.
 
 - X: sustained vocal demand (subjective normalized index)
